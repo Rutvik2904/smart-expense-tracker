@@ -31,19 +31,12 @@ AI-generated:
   `/expenses/{expense_id}` in `src/main.py` — this was a real bug class the
   AI-generated code needed to get right, and it's a good thing to be able
   to explain if asked in an interview.
-- Decide whether y agree with in-memory storage over a JSON file for
-  this assignment, and be ready to say why (or switch it, if you'd rather
-  implement JSON persistence yourself).
 
 ran pytest, all 14 passed"; "tried POSTing amount: 0, got 422 as
 expected"; "traced through storage.py and confirmed the category filter is
 case-insensitive by design, not by accident
 
 ## 3. AI suggestions I decided not to use
-
-**TODO:** this section should reflect a real decision you made. Some
-genuine options the AI-generated code took a position on, where you might
-reasonably disagree and could say so here instead:
 
 - In-memory storage vs. a JSON file for persistence across restarts
 - Auto-incrementing integer ids vs. UUIDs
